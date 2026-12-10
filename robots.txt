@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singlepath2.github.io/usim/sitemap.xml
