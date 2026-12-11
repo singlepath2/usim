@@ -7,3 +7,4 @@
 - [usim-buy/](https://singlepath2.github.io/usim/usim-buy/)
 - [unpaid/](https://singlepath2.github.io/usim/unpaid/)
 - [faq/](https://singlepath2.github.io/usim/faq/)
+- [charge/](https://singlepath2.github.io/usim/charge/) 선불폰 요금 충전 방법(첫 충전·창구·유효 30일)
