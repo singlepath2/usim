@@ -119,3 +119,17 @@ footer{background:#0f1a15;color:#a9b5af;font-size:13.5px;padding:30px 16px}foote
  .visual{min-height:380px}.phone{width:200px}.visual .blob{width:280px;height:280px}.fl{font-size:12px;padding:7px 10px}.fl.a{left:4px;top:40px}.fl.b{right:4px;bottom:80px}.fl.c{left:10px;bottom:22px}.sim{right:14px;top:24px;width:66px}
  .icons a:last-child{grid-column:1/-1}
 }
+
+/* v2 보완 */
+.hx .hours{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.hx .hours li{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:6px 14px 6px 6px;font-size:14px;font-weight:700;color:#fff}
+.hx .hours b{background:var(--y);color:#191600;border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:900}
+.bar.home .btn{font-size:15px}.btn.g2{background:#19a463;color:#fff}
+@media(min-width:760px){
+ .hx{padding:48px 24px 112px}.visual{min-height:480px}
+ body{padding-bottom:0}
+ .bar{left:auto;right:20px;bottom:20px;background:transparent;border:0;box-shadow:none;backdrop-filter:none;padding:0;gap:8px}
+ .bar .btn{flex:none;padding:13px 20px;box-shadow:0 10px 24px rgba(0,0,0,.18);border-radius:99px}
+ footer{padding-bottom:90px}
+}
+@media(max-width:640px){.hx .hours{display:grid;grid-template-columns:1fr 1fr}.hx .hours li{flex-direction:column;align-items:flex-start;gap:4px;border-radius:14px;padding:8px 10px;font-size:14px}.hx{padding-top:30px}.hx h1{font-size:34px}.hx .lead{font-size:16px}.bar.home .btn{padding:12px 6px;font-size:14.5px}}
