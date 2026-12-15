@@ -133,3 +133,28 @@ footer{background:#0f1a15;color:#a9b5af;font-size:13.5px;padding:30px 16px}foote
  footer{padding-bottom:90px}
 }
 @media(max-width:640px){.hx .hours{display:grid;grid-template-columns:1fr 1fr}.hx .hours li{flex-direction:column;align-items:flex-start;gap:4px;border-radius:14px;padding:8px 10px;font-size:14px}.hx{padding-top:30px}.hx h1{font-size:34px}.hx .lead{font-size:16px}.bar.home .btn{padding:12px 6px;font-size:14.5px}}
+
+/* ===== v3 연락처·셀프개통소 ===== */
+.top nav{order:2}
+.htel{order:3;display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:800;font-size:14px;color:var(--g2);border:1.5px solid #cfe9dc;border-radius:99px;padding:6px 12px;white-space:nowrap;background:#fff;letter-spacing:-.01em}
+.htel svg{width:15px;height:15px;flex-shrink:0}.htel:hover{border-color:var(--g)}
+.cta3 .btn.k{grid-column:auto}
+.cta3 .btn.k,.cta3 .btn.tel{padding:13px 12px}
+.cta3 .btn.tel{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none;font-size:15.5px}
+.cta3 .btn.k span,.cta3 .btn.tel span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25}
+.hx .cnote{margin:10px 0 0;font-size:13px;color:#b9d6c8;max-width:560px}
+.tcontact{display:flex;flex-direction:column;gap:2px;background:#fff;border:1.5px solid #cfe9dc;border-radius:16px;padding:12px 14px;margin:0 0 14px}
+.tcontact small{font-size:12.5px;font-weight:800;color:var(--g3)}
+.tcontact a{display:inline-flex;align-items:center;gap:8px;font-size:20px;font-weight:900;text-decoration:none;color:var(--g2);letter-spacing:-.02em}
+.tcontact a svg{width:20px;height:20px;flex-shrink:0}
+.tcontact span{font-size:13px;color:var(--sub)}
+.bar .btn.tel{flex:0 0 48px;max-width:48px;padding:0;background:#fff;color:var(--g);border:1.5px solid var(--g)}
+.bar .btn.tel svg{width:22px;height:22px}
+footer .fcontact{color:#e7f3ec;font-weight:700}
+@media(min-width:760px){
+ .cta3{grid-template-columns:1fr 1fr}
+ .bar .btn.tel{width:50px;height:50px;flex:none;border-radius:50%;padding:0}
+ .bar.wait{opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .25s,transform .25s,visibility .25s}
+ .bar.wait.show{opacity:1;visibility:visible;transform:none}
+}
+@media(max-width:640px){.htel{order:1;font-size:13px;padding:5px 10px}.top nav{order:3}.cta3 .btn.tel{font-size:14.5px}.bar.home .btn.tel{flex:0 0 46px;max-width:46px}}
